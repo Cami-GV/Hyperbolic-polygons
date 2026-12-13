@@ -1,5 +1,5 @@
 # Masters-Code
-This repository constains the Sage code I've implemented during my Master's Degree. It returns a graphic representing a compact Riemann surface endowed with the action of a given finite group, with a given signature.
+This repository contains the Sage code I've implemented during my Master's Degree. It returns a graphic representing a compact Riemann surface endowed with the action of a given finite group, with a given signature.
 
 ### Running Sage code: beginner's guide
 
